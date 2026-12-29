@@ -1,0 +1,11 @@
+A1 controls / pause / stop 589
+A2 projectiles / heat 631
+A3 lock / route / contact 1635
+A4 gate boundary / cancel 1639
+route won 985 3 3375 57 44 3 0
+route won 968 3 3218 54 40 3 1
+route dead 1241 0 0 0 0 0 0
+route late 6000 6 4650 157 93 0 0
+A4 complete input runs 85041
+A5 deterministic stress / starter 570692
+SALT_TRIAL_OK 570692 steps 58227 routeTicks 9194

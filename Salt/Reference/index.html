@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>潮闸突围 · SALTLOCK</title><link rel="stylesheet" href="../dock.css"></head>
+<body>
+<main>
+ <header><strong><i></i> SALTLOCK</strong><b id="hp"></b><span id="job"></span><em id="timer"></em><span id="score"></span></header>
+ <section><canvas width="960" height="600" aria-label="电站平台，北侧撤离。拖动移动与射击"></canvas>
+ <article id="brief"><small id="code">BREAKWATER / 03</small><h1 id="title">潮闸突围</h1><p id="help">初始化图形设备…</p><button data-k="GO" id="go">开始</button></article></section>
+ <footer><div><label id="thermal">炮管温度</label><div class="track"><i id="temp"></i></div></div>
+ <p>WASD 移动　鼠标射击　空格自瞄　拖动自动开火</p>
+ <button data-k="D" id="dash">突进 Shift</button><button data-k="P" id="pause">暂停 P</button><button data-k="R">重置 R</button></footer>
+ <aside id="hint">按住空格自动射击，触屏拖动移动并开火</aside>
+</main>
+<script src="../vendor/playcanvas.min.js"></script><script src="../field.js"></script><script src="game.js"></script><script src="../harbor.js"></script><script src="../pilot.js"></script>
+</body></html>
